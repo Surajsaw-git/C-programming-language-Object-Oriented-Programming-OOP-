@@ -61,5 +61,5 @@ If you are studying from my YouTube channel **IZZYPATH**, follow this order to l
 
 ---
 *Developed by **Suraj Saw** | MIT ADT University*
-*Tutorials available on my YouTube channel: **IZZYPATH**
+*Tutorials available on my YouTube channel: **IZZYPATH***
 
